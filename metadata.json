@@ -1,0 +1,6 @@
+{
+  "name": "ShopEasy",
+  "description": "A beginner friendly e-commerce manual testing practice platform with intentional bugs and interactive test cases",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
